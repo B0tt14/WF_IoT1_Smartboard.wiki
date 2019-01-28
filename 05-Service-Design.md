@@ -5,3 +5,7 @@ Prozess: = Forschungsphase-->Problemidentifikation-->Ideenfindung und Auswahl-->
 * Business Model Canvas
 * Value Proposition Canvas
 * Eventuell Service Architektur
+* Reduktion von Medienbrüchen (economical principle of IoT)
+* IoT-Value Driver = Integration mit dem Nutzern (Beeinflussung deren Nutzerverhalten + Abläufe und Zustände sichtbar machen + Feedback)
+* Fleischformel zur Logik von IoT Geschäftsmodellen
+
