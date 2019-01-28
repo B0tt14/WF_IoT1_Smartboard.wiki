@@ -2,9 +2,9 @@ Service-Design bezeichnet den Prozess der Gestaltung von Dienstleistungen. Es is
 
 Prozess: = Forschungsphase-->Problemidentifikation-->Ideenfindung und Auswahl--> Prototyping--> Implementierung
 
-* Business Model Canvas
-* Value Proposition Canvas
-* Eventuell Service Architektur
+* Business Model Canvas Patrick
+* Value Proposition Canvas Patrick
+* Eventuell Service Architektur Dima
 * Reduktion von Medienbrüchen (economical principle of IoT)
 * IoT-Value Driver = Integration mit dem Nutzern (Beeinflussung deren Nutzerverhalten + Abläufe und Zustände sichtbar machen + Feedback)
 * Fleischformel zur Logik von IoT Geschäftsmodellen
