@@ -1,9 +1,12 @@
-Vorstellung Smartboard
-Smartboard - SMART kapp
+Vorstellung Smartboard<br>
+Smartboard - SMART kapp<br>
 Das Smartboard SMART kapp ist von dem Unternehmen SMART entwickelt worden. Es soll Teamleitern, Lehrern, Schülern, Studenten und Teams helfen auf innovative Weise zu lernen und zuammenzuarbeiten. Das soll zur Folge für bessere Ergebnisse beim Lernen und zusammenarbeiten liefern.
-Das SMART kapp ist in zwei verschiedenen Größen vefügbar, für das Projekt wird das "Landscape" (42 Zoll) Smartboard benutzt. Das Board muss an das Stromnetz angeschlossen werden und anschließend gleich genutzt werden.  
+Das SMART kapp ist in zwei verschiedenen Größen vefügbar, für das Projekt wird das "Landscape" (42 Zoll) Smartboard benutzt. Das Board muss an das Stromnetz angeschlossen werden und anschließend gleich genutzt werden.<br>  
 
-Funktion
+Funktion<br>
+Sobald das Board an das Stromnetz angeschlossen ist kann das Board genutzt werden. In der linken unteren Bildschirmecke befindet sich ein QR-Code, der mit einem Handy gescannt werden kann. Dieser verweist auf den App- bzw. Google-Store. In beiden kann die SMART kapp App gratis heruntergeladen werden. 
+Sobald die App installiert ist kann das Board genutzt werden. Nach der Installation kann der QR-Code am Board wieder gescannt werden und es wird eine Session mit dem Board gestartet. Derjenige der sich als erster mit dem Board verbindet ist der "Moderator". Er kann Einladungen zu der Session per dynamischen oder statischen Link an andere Teilnehmer versenden. Die eingeladenen Teilnehmer brauchen die SMART kapp App nicht um an der Session teilzunehmen. Sie können sowohl am PC als auch am Handy oder am Tablet dran teilnehmen.
+
 
 * Analyse mit Basiselemente der IoT
 * Erklärung der Kommunikationsarten in unserem Scenario. (Wie kommunizieren die Technologien ? )
