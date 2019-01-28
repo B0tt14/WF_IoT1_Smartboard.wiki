@@ -9,4 +9,4 @@ Prozess: = Forschungsphase-->Problemidentifikation-->Ideenfindung und Auswahl-->
 * IoT-Value Driver = Integration mit dem Nutzern (Beeinflussung deren Nutzerverhalten + Abläufe und Zustände sichtbar machen + Feedback)
 * Fleischformel zur Logik von IoT Geschäftsmodellen
 
-haha
+Hallo Test
