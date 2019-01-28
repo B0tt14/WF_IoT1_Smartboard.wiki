@@ -10,7 +10,7 @@ Während am Board gearbeitet wird, wird auf sämtlichen Geräten, die an der Ses
 Der Moderator kann jederzeit die Snapshots in Clouddiensten wie Dropbox, Google-Drive, etc. auf Knopfdruck per App hochladen. Auch kann eingestellt werden, dass am Ende der Session sämtliche Snapshots automatisch hochgeladen werden. Hier kann nur zwischen Google-Drive und Evernote ausgewählt werden.
 ![](https://user-images.githubusercontent.com/23499283/51849882-ea662880-2320-11e9-8366-6703a4846982.png)
 * Basiselemnte: Die Kommunikation zwischen dem Smartboard und anderen Geräten (Handy, Tablet, PC) entsteht über Bluetooth und per Link. Die Identifizierung erfolgt bei Androidgeräten über NFC und bei Applegeräten per Scan des QR-Codes. Der Nutzer nimmt einerseits das Board als User interface auf, da er damit die meiste Zeit interagiert. Zusätzlich ist die SMART App ein weiteres User interface für den Kunden, bei dem er die gesamte Historie sieht und auf Wunsch noch eigen Bilder oder PDFs erstellen kann.
-* Technische Herausforderungen: Arrive and Operate, Software complexity, Nahfeld und Drahtlosekommunikation
+* Technische Herausforderungen: Arrive and Operate beschreibt die Warnehmung des Kunden. Dieser soll Smartobjekte nicht als Computer warnhemen, was bei dem Board zutrifft. Der Nutzer sieht hier nur die für ihn erdachte Oberfläche und was im Hintergrund passiert interessiert ihn erstmal nicht. Die nahfeld und drahtlose Kommunikation erfolgt zwischen den Gerten reibungsfrei.
 
 * Analyse mit Basiselemente der IoT
 * Erklärung der Kommunikationsarten in unserem Scenario. (Wie kommunizieren die Technologien ? )
