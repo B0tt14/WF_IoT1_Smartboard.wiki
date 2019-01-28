@@ -1,1 +1,1 @@
-[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
+[![SMART kapp!](https://smartkapp.com/kapp/images/backgrounds/kapp-banner.jpg)](https://www.rawshorts.com/app/animations/4803aa58385006e42bbbc86e331ddb8a?type=project "SMART kapp!")
