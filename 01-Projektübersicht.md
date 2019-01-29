@@ -18,3 +18,11 @@ Bei Schulungen oder anderen kreativen Gruppenarbeiten werden oft gemeinsame Idee
 **Soll-Zustand:**
 In dem in diesem Hackathon bearbeiteten IoT-Konzept, sollen die erzielten Ergebnisse bei Gruppenarbeiten automatisiert dokumentiert werden. Die digitale Dokumentation soll durch einen eingebetteten Smart Object Computer unterstützt werden.
 
+![](https://user-images.githubusercontent.com/39985344/51896234-49bd4a80-23ac-11e9-8ff3-e334860b6dff.PNG)
+
+Die oben dargestellte Grafik soll diesen Sollzustand verdeutlichen. Der MVP des IoT-Konzepts ist die Reduktion der Medienbrüche im beschriebenen Ist-Zustand zwischen Whiteboard und Smartphone. Während die Teilnehmer der Gruppenarbeit oder der Schulung vorher gezwungen waren die erzielten Ergebnisse selbst per Smartphone zu fotografieren und zu versenden, erfolgt dies im Soll-Zustand automatisiert.
+
+
+**Beispiel:**
+
+Ein global agierender Konzern bietet eine Schulung für seine Mitarbeiter im Bereich Internt of Things an. Die Einladung für die Veranstaltung wird per Mail versand und mit darin enthalten ist auch ein QR-Code, der zur Live-Übertragung der Inhalte des Smart kapp dient. 2 Mitarbeiter sind aktuell auf Montage in China und können daher an der Schulung nicht teilnehmen und  werden die Schulung über den QR-Code mitverfolgen. Nach Abschluss der Schulung erhalten alle Teilnehmer die Ergebnisse als PDF per Mail zugesandt. Zusätzlich erzeugte das Smart kapp regelmäßig Snapshots. Dadurch erhalten die Teilnehmer zusätzlich eine Historie, mit der sie die Ergebnisse besser nachvollziehen können.
