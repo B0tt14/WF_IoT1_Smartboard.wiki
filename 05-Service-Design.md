@@ -11,6 +11,7 @@ Die Value Proposition Canvas ist eine Ergänzung der Business Model Canvas, welc
 ![Value Proposition Canvas](https://user-images.githubusercontent.com/39805907/51900089-b0466680-23b4-11e9-847c-8b3d24e7098e.PNG)
 
 ***
+### Systemarchitektur
 
 ![](https://user-images.githubusercontent.com/23499283/51895333-301b0380-23aa-11e9-95bd-aa11066e702c.png)
 * Reduktion von Medienbrüchen (economical principle of IoT)
