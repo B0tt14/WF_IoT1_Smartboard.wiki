@@ -1,6 +1,6 @@
 ### Erklärung MVP<br>
 
-Die minimale funktionsfähige Umsetzung eines Produktes wir als "minimal viable product" (MVP) bezeichnet. Mit dem MVP soll der minimale Bedarf eines Kunden abgedeckt werden. In der Produktentwicklung hat das MVP eine hohe Priorität um frühzeitig Kunden- und Anwenderfeedback einzuholen.<br>
+Die minimale funktionsfähige Umsetzung eines Produktes wir als "minimum viable product" (MVP) bezeichnet. Mit dem MVP soll der minimale Bedarf eines Kunden abgedeckt werden. In der Produktentwicklung hat das MVP eine hohe Priorität um frühzeitig Kunden- und Anwenderfeedback einzuholen.<br>
 <br>
 
 Das MVP bezüglich "SMART kapp" setzt sich wie folgt zusammen:<br>
