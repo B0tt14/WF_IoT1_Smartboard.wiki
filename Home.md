@@ -1,4 +1,4 @@
-# Smart Kapp (Interaktives smartes Whiteboard)
+## Smart Kapp (Interaktives smartes Whiteboard)
 
 Willkommen zu unserer Dokumentation des Hackathons im Wahlfach Internet of Things am Herrman Hollerith Zentrum.
 
