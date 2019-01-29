@@ -1,7 +1,7 @@
 ## Teamvorstellung
 Das Projektteam bestand insgesamt aus 4 Studenten. Die genaue Verteilung der Aufgaben wird im Projektvorgehen detailliert dargestellt.
 
-[Platzhalter für Bild der Gruppe)
+![](https://user-images.githubusercontent.com/39985344/51900212-074c3b80-23b5-11e9-83cc-8a99241bc404.PNG)
 
 * Dmitri Bilenki
 * Sebastian Bott
@@ -18,7 +18,9 @@ Bei Schulungen oder anderen kreativen Gruppenarbeiten werden oft gemeinsame Idee
 **Soll-Zustand:**
 In dem in diesem Hackathon bearbeiteten IoT-Konzept, sollen die erzielten Ergebnisse bei Gruppenarbeiten automatisiert dokumentiert werden. Die digitale Dokumentation soll durch einen eingebetteten Smart Object Computer unterstützt werden.
 
+
 ![](https://user-images.githubusercontent.com/39985344/51896234-49bd4a80-23ac-11e9-8ff3-e334860b6dff.PNG)
+
 
 Die oben dargestellte Grafik soll diesen Sollzustand verdeutlichen. Der MVP des IoT-Konzepts ist die Reduktion der Medienbrüche im beschriebenen Ist-Zustand zwischen Whiteboard und Smartphone. Während die Teilnehmer der Gruppenarbeit oder der Schulung vorher gezwungen waren die erzielten Ergebnisse selbst per Smartphone zu fotografieren und zu versenden, erfolgt dies im Soll-Zustand automatisiert.
 
