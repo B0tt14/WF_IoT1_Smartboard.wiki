@@ -6,4 +6,3 @@ Am 28 & 29 Januar wurde der zweitägige Hackathon am HHZ in Böblingen im Living
 
 ***
 ### Ablauf Hackathon
-
