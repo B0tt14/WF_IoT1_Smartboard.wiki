@@ -1,7 +1,7 @@
 # Vorstellung Smartboard
 ### Smartboard - SMART kapp
 Das "Smart kapp Board" ist von dem Unternehmen SMART entwickelt worden. Es soll Teamleitern, Lehrern, Schülern, Studenten und Teams helfen auf innovative Weise zu lernen und zuammenzuarbeiten. Das soll zur Folge für bessere Ergebnisse beim Lernen und zusammenarbeiten liefern.
-Das SMART kapp ist in zwei verschiedenen Größen vefügbar, für das Projekt wird das "Landscape" (42 Zoll) Smartboard benutzt. Das Board muss an das Stromnetz angeschlossen werden und anschließend gleich genutzt werden.  
+Das SMART kapp ist in zwei verschiedenen Größen vefügbar, für das Projekt wird das "Landscape" (42 Zoll) Smartboard benutzt.   
 
 ### Funktion
 Sobald das Board an das Stromnetz angeschlossen ist kann das Board genutzt werden. In der linken unteren Bildschirmecke befindet sich ein QR-Code, der mit einem Handy gescannt werden kann. Dieser verweist auf den App- bzw. Google-Store. In beiden kann die SMART kapp App gratis heruntergeladen werden.<br>
