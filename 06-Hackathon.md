@@ -15,4 +15,13 @@ Der zweite Tag galt hauptsächlich der Vorbeitung der Abschlusspräsentation. Hi
 
 ### Illustrationen des Hackathon
 
+![](https://user-images.githubusercontent.com/39805907/51909202-50f45080-23cc-11e9-84f3-d6c35ff027c9.jpeg)
+
+![](https://user-images.githubusercontent.com/39805907/51909217-5c477c00-23cc-11e9-9391-e17df42d0aa9.jpeg)
+
+![](https://user-images.githubusercontent.com/39805907/51909299-987adc80-23cc-11e9-94d2-026877955858.jpeg)
+
+
+
+
 
