@@ -2,7 +2,7 @@ Am 28 & 29 Januar wurde der zweitägige Hackathon am HHZ in Böblingen im Living
 
 ***
 ### Zeitplan & Aufgabenverteilung während des Hackathon
-![Aufgabenverteilung](https://user-images.githubusercontent.com/39805907/51907358-d7a62f00-23c6-11e9-917b-f5f675bccd8c.PNG)
+![Aufgabenverteilung](https://user-images.githubusercontent.com/39805907/51907634-b09c2d00-23c7-11e9-9643-b3d8d266ca5a.PNG)
 
 ***
 ### Ablauf Hackathon
