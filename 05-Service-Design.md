@@ -4,6 +4,11 @@ Service-Design bezeichnet den Prozess der Gestaltung von Dienstleistungen. Es is
 
 ![Business Model Canvas](https://user-images.githubusercontent.com/39805907/51900047-9c9b0000-23b4-11e9-8e28-40d4bb4b11ec.PNG)
 
+***
+
+
+***
+
 ![](https://user-images.githubusercontent.com/23499283/51895333-301b0380-23aa-11e9-95bd-aa11066e702c.png)
 * Reduktion von Medienbrüchen (economical principle of IoT)
 * IoT-Value Driver = Integration mit dem Nutzern (Beeinflussung deren Nutzerverhalten + Abläufe und Zustände sichtbar machen + Feedback)
