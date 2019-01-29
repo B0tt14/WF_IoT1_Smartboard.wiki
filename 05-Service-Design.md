@@ -4,6 +4,8 @@ Service-Design bezeichnet den Prozess der Gestaltung von Dienstleistungen. Es is
 
 ![Business Model Canvas](https://user-images.githubusercontent.com/39805907/51900855-9f96f000-23b6-11e9-9830-ff5a397dc560.PNG)
 ***
+Die Value Proposition Canvas ist eine Ergänzung der Business Model Canvas, welche die beiden Komponenten Kundensegmente und Wertversprechen näher beleuchtet. Ziel des Value Proposition Design ist es, Produkte und Dienstleistungen anhand der zu bewältigenden Aufgaben mit Kundenbedürfnissen in Einklang zu bringen.
+
 ![Value Proposition Canvas](https://user-images.githubusercontent.com/39805907/51900089-b0466680-23b4-11e9-847c-8b3d24e7098e.PNG)
 
 ***
