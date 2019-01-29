@@ -16,22 +16,24 @@ Der zweite Tag galt hauptsächlich der Vorbeitung der Abschlusspräsentation. Hi
 ### Illustrationen des Hackathon
 
 ![](https://user-images.githubusercontent.com/39805907/51909454-fa3b4680-23cc-11e9-9c01-66e7617146e9.jpeg)
+Interaktion mehrere Medien zum testen des Funktionsportfolio
 
 ***
 
 
 ![](https://user-images.githubusercontent.com/39805907/51909299-987adc80-23cc-11e9-94d2-026877955858.jpeg)
+Verwendung des Smart Kapp während des Hackathon
 
 ***
 
 
 ![](https://user-images.githubusercontent.com/39805907/51909202-50f45080-23cc-11e9-84f3-d6c35ff027c9.jpeg)
-
+Liveübertragung des Smart Kapp auf einem Laptop
 ***
 
 
 ![](https://user-images.githubusercontent.com/39805907/51909217-5c477c00-23cc-11e9-9391-e17df42d0aa9.jpeg)
-
+Liveübertragung des Smart Kapp auf einem Smartphone
 ***
 
 
