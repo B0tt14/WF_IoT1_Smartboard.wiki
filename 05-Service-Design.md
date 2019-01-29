@@ -28,19 +28,19 @@ Für das SMART kapp kann wie Folgt die Formel aufgebaut werden:
 
 ![](https://user-images.githubusercontent.com/47110051/51909177-42a63480-23cc-11e9-8455-5ea46a32c41d.png)
 
-****Medienbruch und das Verschwinden von Medienbrüchen <br>
+#####Medienbruch und das Verschwinden von Medienbrüchen <br>
 Ein Medienbruch liegt vor, wenn innerhalb der Information-Übertragungskette ein Wechsel des Mediums notwendig ist. Dies bringt einige Gefahren und Fehlerquellen mit sich wie zum Beispiel die Verlangsamung des Prozesses aber auch sinkender Akzeptanz bei dem Anwender. <br>
 In unserem Fall liegt der Medienbruch in dem folgenden Szenario vor: 
 Snapshots müssen manuell erstellt werden --> Medienbruch
 Diesen Medienbruch überwinden wir in dem eine Funktionalität ergänzt wird, für die automatische Snapshot Erstellung. 
 
-****High Resolution Sensing <br>
+#####High Resolution Sensing <br>
 High Resolution Sensing bedeutet einfach ausgedrückt die lückenlose Überwachung aller Objekte in Echtzeit. 
 In unserem Fall ist dies deutlich zu erkennen. Während der Arbeit an dem SMART kapp werden alle Änderungen in Echtzeit erfasst und an die Teilnehmer sowie an die Moderationsoberfläche gestreamt. Zudem werden in bestimmten Zeitabschnitten ein Snapshot automatisch erfasst und in die Historie aufgenommen. Eine manuelle Snapshot-Erfassung würde den Anwender bei seiner Arbeit ablenken und verzögern, zudem kann während der Diskussion die Snapshot Generierung schlicht einfach vergessen werden. Die Auswirkung von High Resolution Sensing ist damit die kontinuierliche Erfassung von Snapshots und Streaming in Realtime.
 
-****Machine-to-Machine (M2M) <br>
+#####Machine-to-Machine (M2M) <br>
 Die Machine-to-Machine Kommunikation steht für den automatischen Informationsaustausch zwischen Geräten. In unserem Fall findet der Informationsaustausch zwischen dem SMART kapp und dem Smartphone bzw. Tablet des Moderators. Dieser kann wiederrum den Inhalt an entsprechenden Endgeräten freigeben. 
 
-****Integration mit Nutzern <br>
+#####Integration mit Nutzern <br>
 Unter Integration mit Nutzern wird die Feedback Funktion der IoT Anwendung an den Benutzer aber auch die Beeinflussung und Veränderung des Verhaltens verstanden. Das SMART kapp hat keine aktive Feedbackfunktion für den Nutzer, jedoch ist in unserem Fall eine Verhaltensänderung erkennbar. Der Anwender muss manuell keine Snapshots mehr erstellen und die Ergebnisse werden automatisch dokumentiert. 
 
