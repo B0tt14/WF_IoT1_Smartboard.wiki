@@ -6,4 +6,4 @@ Durch eine Halterung wird dieses Problem beseitigt. Der Moderator kann eine Sess
 ### Möglichkeit 2 (Eigenständige Remote Control integrieren)<br>
 Eine andere Möglichkeit ist die Entwicklung einer eigenen Fernsteuerung für das Board. Dadurch entfällt die Pflicht das eigene Smartphone ständig bereit zu haben. Moderatoren haben mehr Zeit sich um andere Dinge zu kümmern, ansttat immer dran zu denken dass das Smartphone genug geladen ist, etc. Durch die eigene Fernsteuerung sollen die gleichen Funktionen wie mit dem Smartphone möglich sein. Darüber hinaus kann die Fernsteuerung per Kabel mit dem Board verbunden werden, dadurch wird die Zuordnung zwischen Board und Fernsteuerung immer klar definiert.<br>
 # Fazit
-
+ 
