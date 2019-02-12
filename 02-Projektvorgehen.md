@@ -1,5 +1,5 @@
 **Projektziele**
-* Einarbeitung in Funkitonalität und Bedienung des "Smart Kapp Boards"
+* Einarbeitung in Funkitonalität und Bedienung des "SMART kapp Boards"
 * Speicherung von Aufschrieben in digitalem Cloud-Speicher (Google Drive)
 * Automatisierte regelmäßige Speicherung der Aufschriebe (Reduktion von Medienbrüchen)
 * Automatische Erstellung eines finalen Dokuments mit allen Zwischenergebnissen
