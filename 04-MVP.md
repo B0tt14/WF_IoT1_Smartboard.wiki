@@ -6,7 +6,7 @@ Die minimale funktionsfähige Umsetzung eines Produktes wird als "minimum viable
 
 
 Das MVP bezüglich "SMART kapp" setzt sich wie folgt zusammen:
-Smartphone bzw. Tablet wird mit dem SMART kapp verbunden<br>
+Smartphone bzw. Tablet wird mit dem "SMART kapp" verbunden<br>
 Teilnehmer zu der Session einladen<br>
 Festlegen des Intervalls für automatisierte Snapshots<br>
 Snapshots werden am Ende der Session als PDF hochgeladen bzw. versendet<br>
