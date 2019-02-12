@@ -1,6 +1,6 @@
 # Vorstellung Smartboard
 ### Smartboard - SMART kapp
-Das "Smart kapp Board" ist von dem Unternehmen SMART entwickelt worden. Es soll Teamleitern, Lehrern, Schülern, Studenten und Teams helfen auf innovative Weise zu lernen und zusammenzuarbeiten. Das hat zur Folge ein besseres Ergebnis beim Lernen und Zusammenarbeiten.
+Das "SMART kapp Board" ist von dem Unternehmen SMART entwickelt worden. Es soll Teamleitern, Lehrern, Schülern, Studenten und Teams helfen auf innovative Weise zu lernen und zusammenzuarbeiten. Das hat zur Folge ein besseres Ergebnis beim Lernen und Zusammenarbeiten.
 Das SMART kapp ist in zwei verschiedenen Größen vefügbar, für das Projekt wird das "Landscape" (42 Zoll) Smartboard benutzt.   
 
 ### Funktion
